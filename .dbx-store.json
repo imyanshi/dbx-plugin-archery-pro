@@ -1,0 +1,26 @@
+{
+  "name": "Archery Pro",
+  "description": "Query Archery inside DBX with SQL completion, Excel export, result comparison, saved workspaces and SQL review workflows.",
+  "icon": "assets/plugin.svg",
+  "tags": [
+    "archery",
+    "sql",
+    "audit",
+    "query",
+    "mysql",
+    "database"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/imyanshi/dbx-plugin-archery-pro",
+  "homepage": "https://github.com/imyanshi/dbx-plugin-archery-pro",
+  "license": "Apache-2.0",
+  "releaseNotes": "First Archery Pro release: SQL completion, pinned tabs, workspaces, range export, result diff and locally configured diagnostics.",
+  "localizations": {
+    "zh-CN": {
+      "name": "Archery 增强版",
+      "description": "在 DBX 中查询 Archery，补全 SQL、导出 Excel、对比结果、管理查询工作区并处理 SQL 审核工单。"
+    }
+  }
+}

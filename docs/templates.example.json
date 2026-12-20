@@ -1,0 +1,4 @@
+{
+  "tenant": "SELECT {{tenant_num}} AS tenant_code;",
+  "chain": "SELECT {{tenant_num}} AS tenant_code, {{request_num}} AS document_number;"
+}

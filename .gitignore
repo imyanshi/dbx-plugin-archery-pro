@@ -1,0 +1,17 @@
+# Modified by imyanshi for Archery Pro, based on nixing178/dbx-plugin-archery v0.1.0.
+node_modules/
+ui/
+dist/
+/preview/
+test-results/
+backend/bin/
+*.dbxp
+*.log
+.DS_Store
+
+# Private tool configurations and local DBX data
+*.local.json
+/private/
+.env*
+ui-state.json
+session.json

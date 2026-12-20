@@ -1,0 +1,59 @@
+Archery Pro 1.0.0
+Modified and extended by imyanshi.
+Based on Archery 审核查询, Copyright 2026 nixing178
+https://github.com/nixing178/dbx-plugin-archery/tree/v0.1.0
+Distributed under the Apache License, Version 2.0. See LICENSE.
+This is an independent fork, not an official release by the original author.
+The vendored DBX Go SDK retains its own license under backend/third_party/dbx-plugin-sdk/.
+
+Changes include SQL completion, result editing aids, spreadsheet export,
+local templates, workspaces, comparison tools, metadata and branding.
+
+Files modified from the upstream release (including metadata):
+README.md
+.dbx-store.json
+.github/workflows/plugin-release.yml
+.gitignore
+assets/connection.svg
+assets/plugin.svg
+backend/go.mod
+backend/internal/archery/client.go
+backend/internal/archery/client_test.go
+backend/internal/rpc/announcement_test.go
+backend/internal/rpc/download_test.go
+backend/internal/rpc/keepalive_test.go
+backend/internal/rpc/privilege_test.go
+backend/internal/rpc/savefile.go
+backend/internal/rpc/savefile_other.go
+backend/internal/rpc/service.go
+backend/internal/rpc/service_test.go
+backend/main.go
+dbx-plugin.toml
+index.html
+manifest.json
+package.json
+pnpm-lock.yaml
+scripts/check-version.mjs
+scripts/probe-sidecar.py
+scripts/smoke-preview.mjs
+src/App.vue
+src/api.ts
+src/components/AppHeader.vue
+src/components/ColumnPickerPanel.vue
+src/components/InstanceTree.vue
+src/components/NavIcon.vue
+src/components/ResultGrid.vue
+src/components/SideNav.vue
+src/components/SqlEditor.vue
+src/components/TablePicker.vue
+src/i18n.ts
+src/lib/panels.ts
+src/lib/result.test.ts
+src/lib/result.ts
+src/lib/sql.ts
+src/lib/xlsx.test.ts
+src/lib/xlsx.ts
+src/main.ts
+src/style.css
+src/types.ts
+src/views/SqlSubmitView.vue

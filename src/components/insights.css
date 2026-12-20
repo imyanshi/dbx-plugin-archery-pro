@@ -1,0 +1,55 @@
+.ix-params, .ix-columns, .ix-columns label, .rg-inspector-tools label, .ix-entry label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ix-params, .ix-columns { flex-wrap: wrap; }
+.ix-params span { background: var(--accent-soft); color: var(--accent); padding: 2px 7px; border-radius: 5px; }
+.ix-entry { display: grid; grid-template-columns: minmax(78px, 1fr) 2fr auto; gap: 12px; }
+.ix-templates textarea.form-control { height: 200px; }
+.ix-templates code { display: block; margin-top: 5px; color: var(--fg); }
+.wb-dialog.ix-pivot { width: min(850px, 94vw); }
+.ix-pivot select { max-width: 260px; }
+.ix-pivot .wb-line label { white-space: nowrap; }
+.ix-pivot .ix-summary { flex: auto; min-height: 80px; overflow: auto; border: 1px solid var(--border); border-radius: 6px; }
+.ix-summary td { font-variant-numeric: tabular-nums; }
+.ix-limit {
+  padding: 6px 14px;
+  font-size: 12px;
+  background: linear-gradient(#ffc10716,#ffc10716), var(--bg);
+  color: var(--warn);
+  border-bottom: 1px solid var(--border);
+}
+.ix-comment, .ix-time {
+  display: block;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--fg-muted);
+  font: 12px/1.5 var(--sans);
+  letter-spacing: 0;
+}
+.ix-time { margin-top: 2px; font-size: 11px; font-variant-numeric: tabular-nums; }
+.ix-date { color: var(--fg-muted); font-size: 12px; }
+.ix-columns { padding: 7px 12px; font-size: 12px; justify-content: space-between; border-top: 1px solid var(--border); }
+.ix-columns small { color: var(--fg-subtle); font-size: 11px; }
+.ix-columns input { accent-color: var(--accent); margin: 0; }
+.column-picker-item .ix-move { width: 21px; height: 22px; }
+.rg-inspector-tools input[type=checkbox] { width: auto; accent-color: var(--accent); }
+.rg-inspector-tools label { white-space: nowrap; }
+.rg-content.ix-nowrap { white-space: pre; overflow-wrap: normal; }
+.ix-tree > div > span { padding-left: 17px; }
+.ix-tree button { padding: 0; text-align: left; font: inherit; white-space: inherit; }
+.ix-tree button:hover { text-decoration: none; background: var(--accent-soft); }
+.result-heading .wb-action { padding-inline: 5px; }
+.result-panel { container-type: inline-size; }
+@container (max-width: 530px) {
+  .result-heading { flex-wrap: wrap; gap: 0 6px; padding: 2px 10px; }
+  .result-heading .result-tabs { flex: 1 1 60%; min-height: 34px; }
+  .result-heading .result-tab-actions { margin-left: auto; padding-bottom: 4px; }
+  .result-heading .spacer { display: none; }
+}
+@container (min-width: 791px) {
+  .rg-body .panel-toolbar .btn.ghost { padding-inline: 5px; }
+  .rg-body .wb-commands { gap: 2px; }
+}
